@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دانا محمد | معرض أعمالي</title>
+<link rel="stylesheet" href="portfolio.css">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">Dana<span>.</span></div>
+  <ul class="nav-links">
+    <li><a class="nav-link" href="#home">الرئيسية</a></li>
+    <li><a class="nav-link" href="#skills">مهاراتي</a></li>
+    <li><a class="nav-link" href="#projects">أعمالي</a></li>
+    <li><a class="nav-link" href="#testimonials">آراء</a></li>
+    <li><a class="nav-link" href="#contact">تواصل</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button id="langBtn">EN</button>
+    <button id="darkBtn">🌙</button>
+    <a class="nav-btn" href="https://wa.me/970595220831" target="_blank">واتساب 💬</a>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="hero-text">
+    <span class="badge">✨ متاحة لفرص عمل جديدة</span>
+    <h1>أهلاً، أنا <span>دانا محمد</span><br><span id="typing"></span><span class="cursor">|</span></h1>
+    <p data-ar="مطورة واجهات أمامية من غزة. أحول الأفكار لمواقع سريعة، أنيقة، ومريحة للعين، بكل حب." data-en="Front-End Developer from Gaza. I turn ideas into fast, elegant websites.">مطورة واجهات أمامية من غزة. أحول الأفكار لمواقع سريعة، أنيقة، ومريحة للعين، بكل حب.</p>
+    <div class="hero-btns">
+      <a class="btn" href="#projects">شاهد أعمالي ↓</a>
+      <a class="btn btn-light" href="../my-cv.html" target="_blank" download>تحميل السيفي PDF 📄</a>
+    </div>
+    <div class="hero-stats">
+      <div><b><span class="counter" data-target="7">0</span>+</b><span>مشاريع</span></div>
+      <div><b><span class="counter" data-target="6">0</span></b><span>تقنيات</span></div>
+      <div><b><span class="counter" data-target="100">0</span>%</b><span>شغف</span></div>
+    </div>
+  </div>
+  <div class="hero-img">
+    <img src="../dana-photo.jpg" alt="دانا محمد">
+    <div class="float-card">🌦️ تطبيق الطقس<br><small>خلفية حية</small></div>
+    <div class="float-card card2">✅ قائمة مهام<br><small>شغالة 100%</small></div>
+  </div>
+</header>
+
+<section class="skills-section" id="skills">
+  <h2>ماذا أُتقن؟</h2>
+  <p>أدواتي الأساسية لبناء تجربة جميلة</p>
+  <div class="skills-grid">
+    <div class="skill-card"><img src="https://cdn-icons-png.flaticon.com/512/732/732212.png"><h3>HTML5</h3><p>بنية نظيفة ودلالية</p></div>
+    <div class="skill-card"><img src="https://cdn-icons-png.flaticon.com/512/732/732190.png"><h3>CSS3</h3><p>حركات ناعمة ومتجاوبة</p></div>
+    <div class="skill-card"><img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png"><h3>JavaScript</h3><p>تفاعل حقيقي مع المستخدم</p></div>
+    <div class="skill-card"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111432.png"><h3>GitHub</h3><p>إدارة مشاريع احترافية</p></div>
+  </div>
+</section>
+
+<section class="projects-section" id="projects">
+  <h2>أعمالي المختارة</h2>
+  <input type="text" id="searchInput" placeholder="🔍 ابحثي عن مشروع... مثلا طقس" onkeyup="searchProjects()">
+  <div class="filters">
+    <button class="filter-btn active" onclick="filterProjects('all',this)">الكل</button>
+    <button class="filter-btn" onclick="filterProjects('app',this)">تطبيقات</button>
+    <button class="filter-btn" onclick="filterProjects('page',this)">صفحات</button>
+  </div>
+  <div class="projects-grid">
+    <div class="project-card" data-cat="page" data-name="سيفي cv">
+      <img src="https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=600&q=80" onclick="openModal('السيفي الخاص بي','سيرة ذاتية أنيقة وجاهزة للطباعة والتحميل.','../my-cv.html')">
+      <div class="project-info"><span class="tag">صفحة</span><h3>السيفي الخاص بي</h3><p>سيرة ذاتية أنيقة وجاهزة للطباعة.</p><a href="#" onclick="openModal('السيفي الخاص بي','سيرة ذاتية أنيقة وجاهزة للطباعة والتحميل.','../my-cv.html');return false">تفاصيل + عرض →</a></div>
+    </div>
+    <div class="project-card" data-cat="page" data-name="مدونة blog">
+      <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=600&q=80" onclick="openModal('مدونتي','مساحة أكتب فيها أفكاري وتجاربي.','../blog-page.html')">
+      <div class="project-info"><span class="tag">صفحة</span><h3>مدونتي</h3><p>مساحة أكتب فيها أفكاري وتجاربي.</p><a href="#" onclick="openModal('مدونتي','مساحة أكتب فيها أفكاري وتجاربي.','../blog-page.html');return false">تفاصيل + عرض →</a></div>
+    </div>
+    <div class="project-card" data-cat="page" data-name="هبوط landing">
+      <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&q=80" onclick="openModal('صفحة هبوط','صفحة هبوط لتطبيق جوال بتصميم عصري.','../landing.html')">
+      <div class="project-info"><span class="tag">صفحة</span><h3>صفحة هبوط</h3><p>صفحة هبوط لتطبيق جوال بتصميم عصري.</p><a href="#" onclick="openModal('صفحة هبوط','صفحة هبوط لتطبيق جوال بتصميم عصري.','../landing.html');return false">تفاصيل + عرض →</a></div>
+    </div>
+    <div class="project-card" data-cat="page" data-name="مطعم restaurant">
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&q=80" onclick="openModal('موقع مطعم','قائمة طعام تفاعلية وصور شهية.','https://dana2004yousef-bit.github.io/restaurant/')">
+      <div class="project-info"><span class="tag">صفحة</span><h3>موقع مطعم</h3><p>قائمة طعام تفاعلية وصور شهية.</p><a href="#" onclick="openModal('موقع مطعم','قائمة طعام تفاعلية وصور شهية.','https://dana2004yousef-bit.github.io/restaurant/');return false">تفاصيل + عرض →</a></div>
+    </div>
+    <div class="project-card" data-cat="app" data-name="آلة حاسبة calculator">
+      <img src="https://images.unsplash.com/photo-1587145820266-a5951ee6f620?w=600&q=80" onclick="openModal('الآلة الحاسبة','حاسبة سريعة ودقيقة، شغالة بالكامل.','../calculator/index.html')">
+      <div class="project-info"><span class="tag green">تطبيق</span><h3>الآلة الحاسبة</h3><p>حاسبة سريعة ودقيقة، شغالة بالكامل.</p><a href="#" onclick="openModal('الآلة الحاسبة','حاسبة سريعة ودقيقة، شغالة بالكامل.','../calculator/index.html');return false">تفاصيل + فتح →</a></div>
+    </div>
+    <div class="project-card" data-cat="app" data-name="مهام todo">
+      <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=600&q=80" onclick="openModal('قائمة المهام','نظمي يومك، أضيفي واحذفي بسهولة.','../todo/index.html')">
+      <div class="project-info"><span class="tag green">تطبيق</span><h3>قائمة المهام</h3><p>نظمي يومك، أضيفي واحذفي بسهولة.</p><a href="#" onclick="openModal('قائمة المهام','نظمي يومك، أضيفي واحذفي بسهولة.','../todo/index.html');return false">تفاصيل + فتح →</a></div>
+    </div>
+    <div class="project-card" data-cat="app" data-name="طقس weather">
+      <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?w=600&q=80" onclick="openModal('تطبيق الطقس','خلفية تتغير حسب حالة الطقس الحقيقية.','../weather/index.html')">
+      <div class="project-info"><span class="tag green">تطبيق</span><h3>تطبيق الطقس</h3><p>خلفية تتغير حسب حالة الطقس الحقيقية.</p><a href="#" onclick="openModal('تطبيق الطقس','خلفية تتغير حسب حالة الطقس الحقيقية.','../weather/index.html');return false">تفاصيل + فتح →</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="testimonials">
+  <h2>قالوا عني 🤍</h2>
+  <div class="testi-grid">
+    <div class="testi-card">⭐⭐⭐⭐⭐<p>"دانا شغلها مرتب ونظيف، والطقس طلع أحلى من ما توقعت."</p><b>- زميلتي في الجامعة</b></div>
+    <div class="testi-card">⭐⭐⭐⭐⭐<p>"موقع المطعم صار شكله فخم وبيفتح النفس، شغل بروفيشنال."</p><b>- صاحب المشروع</b></div>
+    <div class="testi-card">⭐⭐⭐⭐⭐<p>"أسرع وحدة بتسلّم، وبتفهم الفكرة من أول مرة."</p><b>- دكتور المادة</b></div>
+  </div>
+</section>
+
+<section class="contact-section" id="contact">
+  <h2>خلينا نشتغل مع بعض 🤍</h2>
+  <p>عندك فكرة مشروع؟ ابعتيلي رسالة وبتوصلي واتساب على طول</p>
+  <form id="contactForm" onsubmit="sendWhatsApp(event)">
+    <input type="text" id="cName" placeholder="اسمك" required>
+    <input type="text" id="cMsg" placeholder="اكتبي رسالتك هنا..." required>
+    <button type="submit">إرسال على واتساب 📩</button>
+  </form>
+  <div class="contact-box">
+    <a class="contact-item" href="tel:0595220831">📞 <b>0595220831</b><span>اتصلي فيني</span></a>
+    <a class="contact-item" href="https://wa.me/970595220831" target="_blank">💬 <b>واتساب</b><span>رد سريع</span></a>
+    <a class="contact-item" href="#">💻 <b>GitHub</b><span>شوفي كودي</span></a>
+  </div>
+</section>
+
+<footer>صُنع بحب 🤍 بواسطة دانا محمد | <span id="year"></span> | جامعة الأقصى</footer>
+
+<div id="modal" class="modal" onclick="if(event.target===this) closeModal()">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">✕</span>
+    <h3 id="modalTitle"></h3>
+    <p id="modalDesc"></p>
+    <a id="modalLink" class="btn" target="_blank" href="#">فتح المشروع ↗</a>
+  </div>
+</div>
+
+<button id="topBtn">↑</button>
+<script src="portfolio.js"></script>
+</body>
+</html>
